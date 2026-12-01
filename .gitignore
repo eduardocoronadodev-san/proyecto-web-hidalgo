@@ -1,3 +1,9 @@
 /storage/contact/*
 !/storage/contact/.gitkeep
 /app/config/local.php
+/app/
+/database/
+/public/**/*.php
+/tests/*.php
+/vercel.json
+/.vercelignore
