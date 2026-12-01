@@ -1,0 +1,172 @@
+/* ==========================================
+   ESTILOS DE LA PÁGINA ACERCA DE
+   ========================================= */
+.seccion-acerca-contenido {
+    margin-bottom: 50px;
+}
+
+.rejilla-dos-columnas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.tarjeta-informacion-acerca {
+    background-color: #ffffff;
+    padding: 36px 32px;
+    border-radius: 18px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+
+.icono-acerca {
+    width: 52px;
+    height: 52px;
+    background-color: #fef3c7;
+    color: #d97706;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: 18px;
+}
+
+.tarjeta-informacion-acerca h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 12px;
+}
+
+.tarjeta-informacion-acerca p {
+    color: #475569;
+    line-height: 1.65;
+    font-size: 0.98rem;
+}
+
+.subtitulo-seccion {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #d97706;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Formulario de contacto */
+.seccion-contacto {
+    padding-bottom: 70px;
+}
+
+.caja-formulario-contacto {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 40px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.formulario-estilizado {
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fila-formulario {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.etiqueta-formulario {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+.campo-entrada {
+    padding: 11px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    color: #1e293b;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo-entrada:focus {
+    border-color: #d97706;
+    box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.15);
+}
+
+.area-texto {
+    resize: vertical;
+}
+
+.boton-enviar-formulario {
+    background-color: #0f172a;
+    color: #ffffff;
+    border: none;
+    padding: 13px 36px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s;
+}
+
+.boton-enviar-formulario:hover {
+    background-color: #1e293b;
+}
+.admin-alert {
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin: 0 0 18px;
+}
+.admin-alert-success {
+    background: #dcfce7;
+    color: #166534;
+}
+.admin-alert-error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+.campo-honeypot {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+.consentimiento-contacto label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 14px;
+}
+.consentimiento-contacto input {
+    width: auto;
+    margin-top: 3px;
+}
+@media (max-width: 640px) {
+    .rejilla-dos-columnas,
+    .fila-formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .caja-formulario-contacto {
+        padding: 24px 18px;
+    }
+}
