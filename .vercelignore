@@ -1,0 +1,7 @@
+app/
+database/
+docs/
+storage/
+tests/
+.git/
+public/**/*.php

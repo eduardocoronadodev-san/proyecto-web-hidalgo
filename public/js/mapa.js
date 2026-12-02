@@ -1,6 +1,6 @@
 /**
  * mapa.js
- * Lógica del mapa interactivo con Leaflet (mapa.php)
+ * Lógica del mapa interactivo con Leaflet (mapa.html)
  */
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -103,7 +103,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         <h4>${destino.nombre}</h4>
                         <p class="ubicacion-ventana"><i class="fa-solid fa-location-dot"></i> ${destino.ubicacion}</p>
                         <p class="resumen-ventana">${destino.resumen}</p>
-                        <a href="detalle.php?id=${encodeURIComponent(destino.id)}" class="boton-ficha">
+                        <a href="detalle.html?id=${encodeURIComponent(destino.id)}" class="boton-ficha">
                             Ver ficha completa <i class="fa-solid fa-arrow-right"></i>
                         </a>
                     </div>

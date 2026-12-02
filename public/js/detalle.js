@@ -1,6 +1,6 @@
 /**
  * detalle.js
- * Lógica para la página de detalle del destino (detalle.php)
+ * Lógica para la página de detalle del destino (detalle.html)
  */
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     const descDestino = document.getElementById('descripcion-destino');
-    if (descDestino) descDestino.innerHTML = destino.descripcion;
+    if (descDestino) descDestino.textContent = destino.descripcion;
 
     if (destino.categoria === 'gastronomia') {
         const tituloDescripcion = document.getElementById('titulo-descripcion');
@@ -86,7 +86,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const bloqueHistoria = document.getElementById('bloque-historia');
     if (historiaDestino && bloqueHistoria) {
         if (destino.historia) {
-            historiaDestino.innerHTML = destino.historia;
+            historiaDestino.textContent = destino.historia;
             bloqueHistoria.style.display = 'block';
         } else {
             bloqueHistoria.style.display = 'none';
@@ -94,7 +94,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     const recDestino = document.getElementById('texto-recomendaciones');
-    if (recDestino) recDestino.innerHTML = destino.recomendaciones;
+    if (recDestino) recDestino.textContent = destino.recomendaciones;
 
     // Etiqueta e icono de categoría
     const etiquetaEl = document.getElementById('etiqueta-categoria');
@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     </p>
                     <p class="resumen-destino">${otro.resumen}</p>
                     <div class="pie-tarjeta-destino">
-                        <a href="detalle.php?id=${encodeURIComponent(otro.id)}" class="boton-ver-detalle">
+                        <a href="detalle.html?id=${encodeURIComponent(otro.id)}" class="boton-ver-detalle">
                             Ver detalles <i class="fa-solid fa-arrow-right"></i>
                         </a>
                     </div>

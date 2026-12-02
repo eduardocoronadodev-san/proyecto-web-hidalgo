@@ -1,6 +1,6 @@
 /**
  * principal.js
- * Lógica para la página principal (index.php)
+ * Lógica para la página principal (index.html)
  */
 
 document.addEventListener('DOMContentLoaded', function () {

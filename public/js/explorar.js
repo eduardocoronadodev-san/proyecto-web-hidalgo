@@ -1,6 +1,6 @@
 /**
  * explorar.js
- * Lógica para el catálogo interactivo de destinos (explorar.php)
+ * Lógica para el catálogo interactivo de destinos (explorar.html)
  */
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -85,7 +85,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     </p>
                     <p class="resumen-destino">${destino.resumen}</p>
                     <div class="pie-tarjeta-destino">
-                        <a href="detalle.php?id=${encodeURIComponent(destino.id)}" class="boton-ver-detalle">
+                        <a href="detalle.html?id=${encodeURIComponent(destino.id)}" class="boton-ver-detalle">
                             Ver detalles <i class="fa-solid fa-arrow-right"></i>
                         </a>
                         <button type="button" class="boton-favorito ${favoritos.includes(destino.id) ? 'guardado' : ''}" data-id="${destino.id}" aria-label="${favoritos.includes(destino.id) ? 'Quitar de guardados' : 'Guardar'} ${destino.nombre}" aria-pressed="${favoritos.includes(destino.id)}">

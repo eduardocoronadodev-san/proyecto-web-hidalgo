@@ -5,5 +5,3 @@
 /database/
 /public/**/*.php
 /tests/*.php
-/vercel.json
-/.vercelignore
